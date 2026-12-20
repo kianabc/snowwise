@@ -1,4 +1,4 @@
-# First Chair
+# SnowWise
 
 A simple ski forecast for Android and iPhone. For each resort and day it says
 three things: how much new snow, what the snow is like, and whether it is a
