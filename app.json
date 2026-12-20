@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "ski-forecast",
-    "slug": "ski-forecast",
+    "name": "First Chair",
+    "slug": "first-chair",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +20,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Used to list the ski resorts nearest to you first."
+        }
+      ]
+    ]
   }
 }
